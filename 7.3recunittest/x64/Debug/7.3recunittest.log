@@ -1,0 +1,10 @@
+﻿  7.3recunittest.cpp
+C:\Users\User\source\repos\7.3\7.3.cpp(132,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file '/7.3recunittest.cpp')
+  
+C:\Users\User\source\repos\7.3\7.3recunittest\7.3recunittest.cpp(64,54): warning C4474: 'swprintf_s' : too many arguments passed for format string
+  (compiling source file '/7.3recunittest.cpp')
+      C:\Users\User\source\repos\7.3\7.3recunittest\7.3recunittest.cpp(64,54):
+      placeholders and their parameters expect 0 variadic arguments, but 4 were provided
+  
+  7.3recunittest.vcxproj -> C:\Users\User\source\repos\7.3\x64\Debug\7.3recunittest.dll
